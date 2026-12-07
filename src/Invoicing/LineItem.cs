@@ -1,4 +1,4 @@
-namespace Invoicing;
+namespace Invocing;
 
 /// <summary>O linie de factură: produs, cantitate, preț unitar (fără TVA).</summary>
 public sealed record LineItem
