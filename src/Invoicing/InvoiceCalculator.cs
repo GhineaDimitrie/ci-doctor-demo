@@ -26,7 +26,7 @@ public sealed class InvoiceCalculator
         if (lines.Count == 0)
             throw new ArgumentException("An invoice needs at least one line item.", nameof(items));
 
-        var subtotal = Round(lines.Sum(l => l.Total));
+        var subtotal = Round(lines.Sum(l => l.TotalPrice));
         var discount = Round(_discountPolicy.DiscountFor(subtotal));
         var net = subtotal - discount;
         var vat = Round(net * _vatRate);
