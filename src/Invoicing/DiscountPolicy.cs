@@ -22,5 +22,5 @@ public sealed class DiscountPolicy
 
     /// <summary>Valoarea reducerii pentru un subtotal dat.</summary>
     public decimal DiscountFor(decimal subtotal) =>
-        subtotal >= Threshold ? subtotal * Rate : 0m;
+        subtotal >= Threshold ? subtotal * (1 - Rate) : 0m;
 }
