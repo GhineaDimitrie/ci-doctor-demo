@@ -17,7 +17,7 @@ public sealed class DiscountPolicy
             throw new ArgumentOutOfRangeException(nameof(rate), "Rate must be between 0 and 1.");
 
         Threshold = threshold;
-        Rate = rate;
+        Rate = rate
     }
 
     /// <summary>Valoarea reducerii pentru un subtotal dat.</summary>
