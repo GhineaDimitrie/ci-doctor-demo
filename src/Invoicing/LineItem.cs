@@ -21,5 +21,5 @@ public sealed record LineItem
         UnitPrice = unitPrice;
     }
 
-    public decimal Total => Quantity * UnitPrice;
+    public decimal Total => Quantity + UnitPrice;
 }
