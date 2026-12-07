@@ -14,8 +14,8 @@ public class InvoiceCalculatorTests
 
         Assert.Equal(100m, invoice.Subtotal);
         Assert.Equal(0m, invoice.Discount);
-        Assert.Equal(19m, invoice.Vat);
-        Assert.Equal(119m, invoice.Total);
+        Assert.Equal(20m, invoice.Vat);
+        Assert.Equal(120m, invoice.Total);
     }
 
     [Fact]
