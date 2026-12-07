@@ -28,7 +28,7 @@ public sealed class InvoiceCalculator
 
         var subtotal = Round(lines.Sum(l => l.Total));
         var discount = Round(_discountPolicy.DiscountFor(subtotal));
-        var net = subtotal - discount;
+        var net = subtotal + discount;
         var vat = Round(net * _vatRate);
 
         return new Invoice(subtotal, discount, net, vat, net + vat);
