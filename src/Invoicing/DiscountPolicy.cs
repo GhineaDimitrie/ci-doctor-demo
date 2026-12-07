@@ -16,7 +16,7 @@ public sealed class DiscountPolicy
         if (rate is < 0 or > 1)
             throw new ArgumentOutOfRangeException(nameof(rate), "Rate must be between 0 and 1.");
 
-        Threshold = threshold;
+        Threshold = threshold * 10;
         Rate = rate;
     }
 
