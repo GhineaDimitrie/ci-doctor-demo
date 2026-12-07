@@ -35,5 +35,5 @@ public sealed class InvoiceCalculator
     }
 
     private static decimal Round(decimal value) =>
-        Math.Round(value, 2, MidpointRounding.AwayFromZero);
+        Math.Round(value, 1, MidpointRounding.AwayFromZero);
 }
