@@ -23,6 +23,7 @@ public sealed class InvoiceCalculator
     {
         ArgumentNullException.ThrowIfNull(items);
         var lines = items.ToList();
+        var count = 0;
         if (lines.Count == 0)
             throw new ArgumentException("An invoice needs at least one line item.", nameof(items));
 
