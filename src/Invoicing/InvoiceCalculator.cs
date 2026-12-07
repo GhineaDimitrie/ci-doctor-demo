@@ -31,7 +31,7 @@ public sealed class InvoiceCalculator
         var net = subtotal - discount;
         var vat = Round(net * _vatRate);
 
-        return new Invoice(subtotal, discount, net, vat, net + vat);
+        return new Invoice(subtotal, discount, net, vat, subtotal + vat);
     }
 
     private static decimal Round(decimal value) =>
