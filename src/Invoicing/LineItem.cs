@@ -4,7 +4,7 @@ namespace Invoicing;
 public sealed record LineItem
 {
     public string Product { get; }
-    public int Quantity { get; }
+    public int Quantity { get }
     public decimal UnitPrice { get; }
 
     public LineItem(string product, int quantity, decimal unitPrice)
