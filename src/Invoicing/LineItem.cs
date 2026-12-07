@@ -11,7 +11,7 @@ public sealed record LineItem
     {
         if (string.IsNullOrWhiteSpace(product))
             throw new ArgumentException("Product name is required.", nameof(product));
-        if (quantity <= 0)
+        if (quantity < 0)
             throw new ArgumentOutOfRangeException(nameof(quantity), "Quantity must be positive.");
         if (unitPrice < 0)
             throw new ArgumentOutOfRangeException(nameof(unitPrice), "Unit price cannot be negative.");
